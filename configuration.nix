@@ -32,8 +32,6 @@
 
   security.sudo.wheelNeedsPassword = false;
 
-  programs.nix-ld.enable = true;
-
   environment.enableAllTerminfo = true;
   environment.systemPackages = with pkgs; [
     vim
