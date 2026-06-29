@@ -27,6 +27,7 @@
   users.users.gmmyung = {
     isNormalUser = true;
     extraGroups = [ "wheel" "networkmanager" ];
+    initialPassword = "changeme";
   };
 
   security.sudo.wheelNeedsPassword = false;
