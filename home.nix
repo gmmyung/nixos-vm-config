@@ -8,6 +8,7 @@
     pkgs.codex
     pkgs.gh
     pkgs.home-manager
+    pkgs.nodejs
   ];
 
   programs.btop = {
